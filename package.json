@@ -1,6 +1,6 @@
 {
   "name": "pi-customize",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Personal Pi customizations: extensions, skills, prompts, and themes",
   "keywords": [
     "pi-package"
@@ -12,7 +12,9 @@
     "ci": "npm run typecheck && npm test"
   },
   "peerDependencies": {
-    "@earendil-works/pi-coding-agent": "*"
+    "@earendil-works/pi-ai": "*",
+    "@earendil-works/pi-coding-agent": "*",
+    "@earendil-works/pi-tui": "*"
   },
   "devDependencies": {
     "@earendil-works/pi-coding-agent": "^1.10.0",
