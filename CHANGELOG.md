@@ -1,5 +1,15 @@
 # Changelog
 
+## [0.3.0] - 2026-12-18
+
+- Add `/needs-approve` prompt template: present a concise, human-readable plan in chat
+  with details in `local/plan/` (when present) or a temp file, treat every change request
+  as a plan revision, and only start executing after explicit approval of the current
+  full plan.
+- Add `/interview-me` prompt template: interview the user one question at a time about
+  direction only, re-evaluating after each answer, skipping common-sense questions, and
+  showing decisions the agent makes on its own in chat.
+
 ## [0.2.0] - 2026-12-16
 
 - Add `next-prompt` extension: after each run settles — and on session resume, fork, or
