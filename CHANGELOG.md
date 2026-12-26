@@ -1,5 +1,20 @@
 # Changelog
 
+## [0.4.1] - 2026-12-26
+
+- Add `docs/prompts.md`, a Chinese index of all prompt templates grouped by scenario.
+
+## [0.4.0] - 2026-12-26
+
+- Add 12 English prompt templates and their Chinese counterparts (`-zh` suffix):
+  `socratic-questions`, `two-layer-explanation`, `reverse-deconstruction`,
+  `two-axis-analysis`, `fact-check`, `expert-panel`, `first-principles`,
+  `cross-domain-borrowing`, `dual-steelman`, `minimal-experiment`, `hidden-talent`,
+  and `life-design`.
+- All templates accept a single free-form input via `${@}`, so the model semantically maps
+  the user's raw input to each prompt's fields instead of requiring fixed positional
+  arguments.
+
 ## [0.3.0] - 2026-12-18
 
 - Add `/needs-approve` prompt template: present a concise, human-readable plan in chat
