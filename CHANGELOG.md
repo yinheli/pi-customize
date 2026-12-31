@@ -1,5 +1,14 @@
 # Changelog
 
+## [0.6.0] - 2026-12-31
+
+- Add `agents-local-md` extension: load `AGENTS.local.md` — a private, git-ignored
+  supplement to `AGENTS.md` that Pi does not discover natively — from the working
+  directory and every ancestor directory, and inject it into the system prompt rendered
+  exactly like a native context file. Re-read on every run, so edits apply from the next
+  turn; Pi diffs the section, so the provider prompt cache survives unchanged turns.
+  Respects `--no-context-files`.
+
 ## [0.5.0] - 2026-12-31
 
 - Add `partner` extension: appends `extensions/partner/instructions.md` as a `partner`
