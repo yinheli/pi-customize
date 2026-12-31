@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.6.1] - 2026-12-31
+
+- Make the `partner` instructions more project-neutral and safer across projects:
+  adapt explanation depth to the user's background instead of assuming low
+  technical knowledge, ask with a recommendation and options instead of
+  empty-handed, scope autonomous decisions to agreed goals, and clarify that
+  product intent is understood rather than owned.
+
 ## [0.6.0] - 2026-12-31
 
 - Add `agents-local-md` extension: load `AGENTS.local.md` — a private, git-ignored
