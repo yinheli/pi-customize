@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.5.0] - 2026-12-31
+
+- Add `partner` extension: appends `extensions/partner/instructions.md` as a `partner`
+  section of the system prompt in every session and project where the package is
+  installed. The file is re-read on every run, so edits apply from the next turn; an empty
+  or missing file disables it. Sections are diffed by Pi, so the provider prompt cache
+  survives unchanged turns.
+
 ## [0.4.1] - 2026-12-26
 
 - Add `docs/prompts.md`, a Chinese index of all prompt templates grouped by scenario.
